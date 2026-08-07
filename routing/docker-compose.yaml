@@ -28,7 +28,7 @@ services:
       - "minio"
 
   grafana:
-    image: "grafana/grafana:latest@sha256:121a7a9ece6dc10b969f1f96eed64b4f07dfac0d0b8abc070f7cb83bbde86f63"
+    image: "grafana/grafana:latest@sha256:ab5cb380e3ff3172d6c8bd2e7cfd31cce977d2881b260e1f5bc089bf0b759b43"
     restart: "unless-stopped"
     user: '0'
     volumes:
