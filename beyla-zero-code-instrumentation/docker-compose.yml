@@ -7,7 +7,7 @@ services:
   # runtime's internal goroutine offsets for 1.26, which silently drops
   # every trace and RED metric with no attach errors surfaced.
   demo-app:
-    image: golang:1.26@sha256:ae5a2316d12f3e78fd99177dad452e6ad4f240af2d71d57b480c3477f250fec6
+    image: golang:1.26@sha256:26326682769ca980f8f1d3b1f52be2dd1c1d25270e3de3fe0c97d6bb65df3556
     volumes:
       - ./app:/app
     working_dir: /app
